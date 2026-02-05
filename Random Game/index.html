@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/estilos.css">
+	<script src="https://kit.fontawesome.com/938f871f32.js" crossorigin="anonymous"></script>
+	<title>Random Game</title>
+</body>
+</head>
+<body>
+
+
+	<!-- INICIO -->
+	<div class="fondo start">
+		<p class="gameName">Random Game</p>
+		<button class="btn startBtn">Comenzar</button>
+	</div>
+
+
+	<!-- JUEGO -->
+	<div class="fondo game">
+		<i class="fa-solid fa-circle-chevron-left backBtn"></i>
+		<p class="gameName">Random Game</p>
+		<form action="" class="gameForm">
+			
+			<label class="label" for="">Ingrese un numero del 1 al 100</label>
+			<div>
+				<input class="input" type="number" min="1" max="100" maxlenght="3" placeholder="1"required>
+				<button class="submit">Enter</button>
+			</div>
+			<div class="gameIntentos">Intentos
+				<div class="intentosBox"></div>
+			</div>
+			<span>Pista: <span class="gamePista"></span></span>
+			
+		</form>
+		<div class="gameOver">
+			<p class="p1"></p>
+			<p class="p2">El numero randon es 76</p>
+			<button class="restartBtn btn">Jugar de nuevo</button>
+		</div>
+		<div class="gameRecord">
+			<p class="registros"><u>Registros</u></p>
+		</div>
+			
+	</div>
+
+	<script src="js/main.js"></script>
+
+</html>
+
+

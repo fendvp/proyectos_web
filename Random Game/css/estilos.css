@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+1+Code:wght@500;700&display=swap');
+
+
+
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'M PLUS 1 Code', monospace;
+	overflow: hidden;
+}
+
+:root{
+	--primary-color: #cc3dc3;
+	--second-color: #05073e;
+}
+
+body{
+	background-color: var(--second-color);
+
+}
+
+
+.fondo{
+	width: 100vw;
+	height: 100vh;
+	position: absolute;
+}
+
+
+.start{
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: center;
+	align-items: center;
+	gap:2em;
+	color:var(--primary-color);
+}
+
+
+.gameName{
+	font-size: 3em;
+	user-select: none;
+}
+
+.btn{
+	background-color: transparent;
+	border: 1px solid var(--primary-color);
+	color: var(--primary-color);
+	font-size: 1.3em;
+	padding: .3em 4em;
+	outline: none;
+}
+
+.btn:hover{
+	background-color: var(--primary-color);
+	color:var(--second-color);
+	cursor: pointer;
+	transition: background-color .3s,color .3s;
+}
+
+.startOut{
+	opacity: 0;
+	transition: opacity 1s;
+	z-index: -1;
+}
+
+
+.game{
+	position: absolute;
+	z-index: -1;
+	left:100vw;
+	color:var(--primary-color);
+	display: flex;
+	flex-flow: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.gameIn{
+	left:0;
+	z-index: 50;
+	transition: left 2s ease;
+}
+
+.backBtn{
+	font-size: 3em;
+	position: absolute;
+	left: 1.5em;
+	top: 1.5em;
+	cursor: pointer;
+}
+
+
+.game .gameName,.gameForm,.gameRecord{
+	flex: 1 0 0;
+	display: flex;
+	align-items: start;
+	justify-content: center;
+	width: 100vw;
+}
+
+.game .gameName{
+	align-items: center;
+}
+
+.gameForm{
+	flex-flow: column nowrap;
+	align-items: center;
+	position: relative;
+	font-size: 1.15em;
+	gap: .8em;
+}
+
+	
+	.intentosBox{
+		margin-left:10px;
+	}
+
+	.gameIntentos, .intentosBox{
+		display: flex;
+		gap: 5px;
+		font-weight: 300;
+	}
+
+	.label{
+		font-weight: bold;
+		font-size: 1.3em;
+	}
+
+	.input{
+		background-color: var(--primary-color);
+		color:var(--second-color);
+		text-align: center;
+		font-size: 1.5em;
+		font-weight: 700;
+		outline: none;
+		padding: 10px 0;
+		border: none;
+	}
+
+	.input::placeholder{
+		color:var(--second-color);
+		opacity: .6;
+	}
+
+	.submit{
+		background-color: transparent;
+		color: var(--primary-color);
+		font-size: 1.4em;
+		padding: 10px 15px;
+		outline: none;
+		border: 1px solid var(--primary-color);
+		cursor: pointer;
+
+	}
+
+	.submit:hover{
+		color:var(--second-color);
+		background-color: var(--primary-color);
+		transition: color .3s, background-color .3s;
+	}
+
+	.box{
+		width: 1em;
+		height: 1em;
+		border: 1px solid var(--primary-color);
+	}
+
+	.gamePista{
+		font-size: 1.15em;
+	}
+
+
+.gameOver{
+	position: absolute;
+	text-align: center;
+	z-index: -1;
+	opacity: 0;
+}
+
+.p1{
+	font-weight: 700;
+	font-size: 1.6em;
+}
+
+.p2{
+	margin:20px 0;
+}
+
+.gameRecord{
+	align-items: start;
+	width: 50vw;
+	text-align: center;
+	font-size: 1.4em;
+	font-weight: 700;
+}
+
+
+
+.registros div, .registros p{
+	font-size: .8em;
+	font-weight: 300;
+	border-bottom: 1px solid var(--primary-color);
+}
+
+
+
+
+
+
+
+
+
+	input[type=number]::-webkit-inner-spin-button, 
+	input[type=number]::-webkit-outer-spin-button { 
+	  -webkit-appearance: none; 
+	  margin: 0; 
+	}
+
+	input[type=number] { -moz-appearance:textfield; }
+	
+
+
+.formOut{
+	position: relative;
+	z-index: -1;
+	opacity: 0;
+	transition: opacity 2s;
+}
+
+.overIn{
+	opacity: 1;
+	transition: opacity 2s;
+	z-index: 100;
+}

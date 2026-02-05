@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root{
+	--fuente:'Share Tech Mono', monospace;	
+}
+
+
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+
+.cont{
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: center;
+	align-items: center;
+	width: 100vw;
+	height: 100vh;
+	background-color: #010101;
+}
+
+#timer{
+	color: #fdffdf;
+	font-family: var(--fuente);
+	font-size: 4rem;
+	flex:1;
+	display: flex;
+	align-items: end;
+
+}
+
+.btnCont{
+	flex:1;
+	display: flex;
+	align-items: center;
+	gap:1em;
+}
+
+.btn{
+	font-size: 1.5rem;
+	padding:15px 20px;
+	border-radius: 50%;
+	border: none;
+}
+
+*:disabled{
+	color: black;
+	background-color: fff;
+	opacity: 0;
+	transition: opacity .4s;
+}

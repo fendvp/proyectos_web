@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,500;6..12,700&display=swap');
+
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'Nunito Sans', sans-serif;
+}
+
+body{
+	background-color: #dffffa;
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: start;
+}
+
+.cont{
+	border-radius: 4px;
+	background-color: #fff;
+	margin-top:5em;
+	/*outline:1px solid black;*/
+	display: flex;
+	flex-flow: column nowrap;
+	min-width: 350px;
+	gap: 15px;
+	box-shadow: 0px 0px 40px 5px rgba(180,180,180,0.81);}
+
+.date{
+	margin-left: 20px;
+	margin-top: 15px;
+	display: flex;
+	align-items: center;
+}
+
+.dia{
+	font-size: 3em;
+	font-weight: bold;
+	margin-right: 10px;
+	line-height: 1em;
+}
+
+.saltoLinea{
+	display: flex;
+	flex-flow: column;
+
+}
+.mes{
+	font-weight: bold;
+}
+
+.año{
+	letter-spacing: 1px;
+}
+
+
+.formTareas{
+	/*outline: 1px solid blueviolet;*/
+	display: flex;
+	gap:5px;
+	justify-content: center;
+}
+
+#input{
+	all:unset;
+	background-color: #ddd;
+	padding-left: 5px;
+	border-radius: 4px;
+}
+
+
+#add{
+	all:unset;
+	background-color: #ddd;
+	padding: 5px 11px;
+	border-radius: 50%;
+	cursor:pointer;
+	font-weight: bold;
+	user-select: none;
+}
+
+#add:hover{
+	background-color: #bbb;
+}
+
+#order{
+	all:unset;
+	color:#fff;
+	background-color: #B13232;
+	padding: 5px 10px;
+	border-radius: 4px;
+	cursor:pointer;
+}
+
+
+.tareas, .tareasCont .tareasCompletadas{
+	display: flex;
+	flex-flow: column nowrap;
+	align-items: center;
+	/*outline: 1px solid skyblue;*/
+
+
+}
+
+.tarea{
+	color: #fff;
+	background-color: #29BD53;
+	width: 89%;
+	padding: 5px;
+	border-radius: 4px;
+	margin-bottom: 10px;
+	font-weight: bold;
+	white-space: nowrap;
+	overflow-x: hidden;
+	user-select: none;
+	cursor:pointer;
+
+}
+
+.toggle{
+	background-color: #ddd;
+	color:#000;
+	text-decoration: line-through;
+	font-weight: normal;
+}

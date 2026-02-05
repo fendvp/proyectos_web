@@ -1,0 +1,13 @@
+Proxima actualizacion:
+
+Pantalla de menu
+
+diseño
+
+Nombres para los jugadores
+
+Contador de victorias
+
+Reseteador
+
+Pantalla de Ganador

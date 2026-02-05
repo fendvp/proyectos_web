@@ -1,0 +1,105 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'Montserrat', sans-serif;
+	text-decoration: none;
+	list-style: none;
+}
+
+/*---------------------------------------HEADER---------------------------------------*/
+/*---------------------------------IMAGEN DE FONDO------------------------------------*/
+
+
+.hero{
+	width: 100vw;
+	height: 100vh;
+	background-image: url(https://st2.depositphotos.com/1020618/10267/i/600/depositphotos_102675742-stock-photo-barbecue-grill-with-various-kinds.jpg);
+	background-size: cover;
+	background-position: center;
+	background-color: rgb(000,000,000, .6);
+	background-blend-mode: soft-light;
+	position: fixed;
+	z-index: -1;
+}
+
+
+/*------------------------------FIN DE IMAGEN DE FONDO--------------------------------*/
+/*------------------------------------------------------------------------------------*/
+
+
+.header{
+	width: 100vw;
+	height: 10vh;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 15px;
+	border-bottom: 1px solid #aaa;
+	background-color: rgb(245,245,245, .15);
+	}
+
+	.header a{
+		text-decoration: none;
+		color: #ffa904;
+		font-size: 1.1em;
+		font-weight: 700
+
+	}
+
+	.header i{
+		font-size: 1.4em;
+	}
+
+/*------------------------------------FIN DE HEADER-----------------------------------*/
+/*------------------------------------------------------------------------------------*/
+/*----------------------------------------MAIN----------------------------------------*/
+
+
+/*-------------------------------------FIN DE MAIN------------------------------------*/
+/*------------------------------------------------------------------------------------*/
+/*----------------------------------------FOOTER--------------------------------------*/
+
+
+.footer{
+	width:100%;
+	height: 20vh;
+	background-color: rgba(0, 0, 0);
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: center;
+	align-items: center;
+	border-top: 1px solid #aaa;
+	color: #fff;
+}
+
+	.footer ol{
+		list-style-type: none;
+		display: flex;
+		flex-flow: column nowrap;
+		align-items: center;
+	}
+
+		.footer li{
+			padding: 2px 0;
+		}
+
+		.footer p{
+			margin: 10px;
+			font-size: 1.4em;
+		}
+
+		.footer a{	
+			color: #fff;
+			text-decoration: none;
+			font-size: 1.1em;
+			font-weight: 300;
+		}
+
+		.footer a i{
+			padding-right: 7px;
+			font-weight: 500;
+		}
+
+
+/*------------------------------------FIN DE FOOTER-----------------------------------*/
